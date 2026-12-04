@@ -4,37 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TacTic Solutions — petits outils sur mesure</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
-:root{--tc-1f6b4b:#1F6B4B;--tc-16211c:#16211C;--tc-c7d6cd:#C7D6CD;--tc-4d5a53:#4D5A53;--tc-3e4b44:#3E4B44;--tc-dce2dd:#DCE2DD;--tc-d9ded8:#D9DED8;--tc-eef0ec:#EEF0EC;--tc-f6f7f4:#F6F7F4;--tc-9cc5a9:#9CC5A9;--tc-e6eae5:#E6EAE5;--tc-e3efe8:#E3EFE8;--tc-c9d3cc:#C9D3CC;--tc-36453d:#36453D;--tc-cfe3d5:#CFE3D5;--tc-d3e0d8:#D3E0D8;--tc-2c3a33:#2C3A33;--tc-dce6e0:#DCE6E0;--tc-8a968f:#8A968F;--tc-f1faf5:#F1FAF5;--tc-dcf5e7:#DCF5E7;--tc-ink-rgb:22,33,28}
-html[data-theme="sauge"]{--tc-1f6b4b:#4A6E52;--tc-16211c:#1A201B;--tc-c7d6cd:#CCD4CD;--tc-4d5a53:#515953;--tc-3e4b44:#424A44;--tc-dce2dd:#DDE1DE;--tc-d9ded8:#D9DEDA;--tc-eef0ec:#EDF0EE;--tc-f6f7f4:#F5F7F6;--tc-9cc5a9:#A8C1AD;--tc-e6eae5:#E6EAE7;--tc-e3efe8:#E7EEE8;--tc-c9d3cc:#CCD2CD;--tc-36453d:#3B433D;--tc-cfe3d5:#D5E1D7;--tc-d3e0d8:#D7DFD8;--tc-2c3a33:#313932;--tc-dce6e0:#DFE5E0;--tc-8a968f:#8E958F;--tc-f1faf5:#F4F9F5;--tc-dcf5e7:#E4F2E7;--tc-ink-rgb:26,32,27}
-html[data-theme="olive"]{--tc-1f6b4b:#56662A;--tc-16211c:#1D2016;--tc-c7d6cd:#CFD4C6;--tc-4d5a53:#54584D;--tc-3e4b44:#45493E;--tc-dce2dd:#DFE1DB;--tc-d9ded8:#DBDDD7;--tc-eef0ec:#EEF0EC;--tc-f6f7f4:#F6F7F4;--tc-9cc5a9:#B3C098;--tc-e6eae5:#E8EAE4;--tc-e3efe8:#EAEDE2;--tc-c9d3cc:#CED2C8;--tc-36453d:#3F4336;--tc-cfe3d5:#DAE0CD;--tc-d3e0d8:#DADED2;--tc-2c3a33:#34382C;--tc-dce6e0:#E1E5DB;--tc-8a968f:#919489;--tc-f1faf5:#F6F9F1;--tc-dcf5e7:#EAF2DB;--tc-ink-rgb:29,32,22}
-html[data-theme="sapin"]{--tc-1f6b4b:#1F4F40;--tc-16211c:#19201D;--tc-c7d6cd:#CAD5D0;--tc-4d5a53:#505955;--tc-3e4b44:#414A46;--tc-dce2dd:#DCE1DF;--tc-d9ded8:#D9DEDC;--tc-eef0ec:#EDF0EF;--tc-f6f7f4:#F5F7F6;--tc-9cc5a9:#A2C2B5;--tc-e6eae5:#E6EAE8;--tc-e3efe8:#E5EEEA;--tc-c9d3cc:#CAD2CF;--tc-36453d:#394440;--tc-cfe3d5:#D2E1DB;--tc-d3e0d8:#D5DFDB;--tc-2c3a33:#2F3935;--tc-dce6e0:#DEE5E2;--tc-8a968f:#8C9591;--tc-f1faf5:#F3F9F7;--tc-dcf5e7:#E1F3EC;--tc-ink-rgb:25,32,29}
-html[data-theme="terracotta"]{--tc-1f6b4b:#B5543A;--tc-16211c:#291A15;--tc-c7d6cd:#E4CBC4;--tc-4d5a53:#65514B;--tc-3e4b44:#56423C;--tc-dce2dd:#E9DDDA;--tc-d9ded8:#E5D9D6;--tc-eef0ec:#F5EDEB;--tc-f6f7f4:#FBF5F4;--tc-9cc5a9:#EBA693;--tc-e6eae5:#F0E6E3;--tc-e3efe8:#FAE7E1;--tc-c9d3cc:#DDCCC7;--tc-36453d:#523B34;--tc-cfe3d5:#F7D4CA;--tc-d3e0d8:#EDD7D1;--tc-2c3a33:#45302B;--tc-dce6e0:#F0DFDA;--tc-8a968f:#A18E88;--tc-f1faf5:#FFF5F2;--tc-dcf5e7:#FEE8E2;--tc-ink-rgb:41,26,21}
-html[data-theme="brique"]{--tc-1f6b4b:#9A3B2B;--tc-16211c:#291A16;--tc-c7d6cd:#E4CBC6;--tc-4d5a53:#65514D;--tc-3e4b44:#56423E;--tc-dce2dd:#E9DDDB;--tc-d9ded8:#E5D9D7;--tc-eef0ec:#F5EDEC;--tc-f6f7f4:#FBF5F4;--tc-9cc5a9:#EBA597;--tc-e6eae5:#F0E6E4;--tc-e3efe8:#FBE6E2;--tc-c9d3cc:#DDCBC8;--tc-36453d:#523A36;--tc-cfe3d5:#F7D4CC;--tc-d3e0d8:#EDD7D2;--tc-2c3a33:#45302C;--tc-dce6e0:#F0DFDB;--tc-8a968f:#A18D89;--tc-f1faf5:#FFF5F3;--tc-dcf5e7:#FEE8E4;--tc-ink-rgb:41,26,22}
-html[data-theme="rouille"]{--tc-1f6b4b:#9C5228;--tc-16211c:#271B15;--tc-c7d6cd:#E1CDC4;--tc-4d5a53:#62534B;--tc-3e4b44:#53443C;--tc-dce2dd:#E7DEDA;--tc-d9ded8:#E4DAD6;--tc-eef0ec:#F4EEEB;--tc-f6f7f4:#FAF6F4;--tc-9cc5a9:#E1AC91;--tc-e6eae5:#EFE7E3;--tc-e3efe8:#F7E8E0;--tc-c9d3cc:#DBCDC6;--tc-36453d:#4E3C33;--tc-cfe3d5:#F2D7C9;--tc-d3e0d8:#E9D8D0;--tc-2c3a33:#42322A;--tc-dce6e0:#EDE0DA;--tc-8a968f:#9E8F87;--tc-f1faf5:#FFF5F0;--tc-dcf5e7:#FFE9DE;--tc-ink-rgb:39,27,21}
-html[data-theme="ocre"]{--tc-1f6b4b:#8C6418;--tc-16211c:#241D13;--tc-c7d6cd:#DAD0C1;--tc-4d5a53:#5D5549;--tc-3e4b44:#4E463A;--tc-dce2dd:#E4DFD9;--tc-d9ded8:#E0DCD5;--tc-eef0ec:#F2EFEB;--tc-f6f7f4:#F8F6F3;--tc-9cc5a9:#D1B58A;--tc-e6eae5:#ECE8E2;--tc-e3efe8:#F2EADF;--tc-c9d3cc:#D6CFC5;--tc-36453d:#493F31;--tc-cfe3d5:#E9DBC6;--tc-d3e0d8:#E4DBCE;--tc-2c3a33:#3D3528;--tc-dce6e0:#E9E2D8;--tc-8a968f:#999186;--tc-f1faf5:#FCF7EE;--tc-dcf5e7:#FBECD4;--tc-ink-rgb:36,29,19}
-html[data-theme="noisette"]{--tc-1f6b4b:#7A5235;--tc-16211c:#231D18;--tc-c7d6cd:#DACFC8;--tc-4d5a53:#5D544F;--tc-3e4b44:#4E4540;--tc-dce2dd:#E4DFDC;--tc-d9ded8:#E0DBD8;--tc-eef0ec:#F2EFEC;--tc-f6f7f4:#F8F6F5;--tc-9cc5a9:#D0B39E;--tc-e6eae5:#ECE8E5;--tc-e3efe8:#F2EAE4;--tc-c9d3cc:#D6CEC9;--tc-36453d:#493F38;--tc-cfe3d5:#E9DAD0;--tc-d3e0d8:#E4DAD4;--tc-2c3a33:#3D342E;--tc-dce6e0:#E9E2DD;--tc-8a968f:#99918B;--tc-f1faf5:#FCF6F2;--tc-dcf5e7:#FBEADF;--tc-ink-rgb:35,29,24}
-html[data-theme="petrole"]{--tc-1f6b4b:#1D5E68;--tc-16211c:#172022;--tc-c7d6cd:#C7D5D7;--tc-4d5a53:#4E595B;--tc-3e4b44:#3F4A4C;--tc-dce2dd:#DBE1E3;--tc-d9ded8:#D7DEDF;--tc-eef0ec:#ECF0F1;--tc-f6f7f4:#F4F7F8;--tc-9cc5a9:#9AC1C8;--tc-e6eae5:#E5EAEB;--tc-e3efe8:#E3EEF0;--tc-c9d3cc:#C9D2D4;--tc-36453d:#374446;--tc-cfe3d5:#CEE1E4;--tc-d3e0d8:#D3DFE1;--tc-2c3a33:#2D393B;--tc-dce6e0:#DCE5E7;--tc-8a968f:#8A9597;--tc-f1faf5:#F1F9FA;--tc-dcf5e7:#DDF3F6;--tc-ink-rgb:23,32,34}
-html[data-theme="ardoise"]{--tc-1f6b4b:#3F5A73;--tc-16211c:#1A1F23;--tc-c7d6cd:#CCD3D9;--tc-4d5a53:#51575D;--tc-3e4b44:#43484E;--tc-dce2dd:#DDE1E4;--tc-d9ded8:#D9DDE0;--tc-eef0ec:#EDEFF1;--tc-f6f7f4:#F5F7F8;--tc-9cc5a9:#A8BCCE;--tc-e6eae5:#E6E9EC;--tc-e3efe8:#E7ECF1;--tc-c9d3cc:#CCD1D5;--tc-36453d:#3B4248;--tc-cfe3d5:#D5DEE8;--tc-d3e0d8:#D7DDE3;--tc-2c3a33:#31373D;--tc-dce6e0:#DFE4E8;--tc-8a968f:#8E9398;--tc-f1faf5:#F4F8FC;--tc-dcf5e7:#E4EFFA;--tc-ink-rgb:26,31,35}
-html[data-theme="marine"]{--tc-1f6b4b:#2A4A75;--tc-16211c:#191F26;--tc-c7d6cd:#CAD2DE;--tc-4d5a53:#505761;--tc-3e4b44:#414852;--tc-dce2dd:#DDE0E6;--tc-d9ded8:#D9DDE2;--tc-eef0ec:#EDEFF3;--tc-f6f7f4:#F5F7F9;--tc-9cc5a9:#A3BBDC;--tc-e6eae5:#E6E9EE;--tc-e3efe8:#E5ECF5;--tc-c9d3cc:#CBD1D9;--tc-36453d:#3A424C;--tc-cfe3d5:#D2DEEE;--tc-d3e0d8:#D6DDE7;--tc-2c3a33:#303741;--tc-dce6e0:#DEE4EB;--tc-8a968f:#8D939C;--tc-f1faf5:#F3F8FF;--tc-dcf5e7:#E4EFFE;--tc-ink-rgb:25,31,38}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-700-normal.woff2) format('woff2')}
+:root{--tc-1f6b4b:#1D5E68;--tc-16211c:#172022;--tc-c7d6cd:#C7D5D7;--tc-4d5a53:#4E595B;--tc-3e4b44:#3F4A4C;--tc-dce2dd:#DBE1E3;--tc-d9ded8:#D7DEDF;--tc-eef0ec:#ECF0F1;--tc-f6f7f4:#F8FAFB;--tc-9cc5a9:#9AC1C8;--tc-e6eae5:#E5EAEB;--tc-e3efe8:#EAF3F4;--tc-c9d3cc:#C9D2D4;--tc-36453d:#374446;--tc-cfe3d5:#CEE1E4;--tc-d3e0d8:#D3DFE1;--tc-2c3a33:#2D393B;--tc-dce6e0:#DCE5E7;--tc-8a968f:#8A9597;--tc-f1faf5:#F1F9FA;--tc-dcf5e7:#DDF3F6;--tc-ink-rgb:23,32,34;--tc-deep:#14454D}
 
-#tp{position:fixed;left:16px;bottom:16px;z-index:50;font-family:Inter,system-ui,sans-serif;font-size:14px}
-#tp-btn{display:flex;align-items:center;gap:8px;background:#FFFFFF;color:var(--tc-16211c);border:1px solid var(--tc-c7d6cd);border-radius:999px;padding:9px 14px 9px 10px;font:inherit;font-weight:600;cursor:pointer;box-shadow:0 4px 14px rgba(var(--tc-ink-rgb),.15)}
-#tp-btn:hover{border-color:var(--tc-1f6b4b)}
-#tp-btn .tp-sw{width:18px;height:18px}
-#tp-menu{position:absolute;left:0;bottom:calc(100% + 8px);width:300px;max-height:70vh;overflow:auto;background:#FFFFFF;border:1px solid var(--tc-c7d6cd);border-radius:14px;padding:10px 12px 12px;box-shadow:0 10px 30px rgba(var(--tc-ink-rgb),.18)}
-#tp-menu[hidden]{display:none}
-.tp-g{margin:8px 2px 4px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--tc-4d5a53)}
-.tp-row{display:grid;grid-template-columns:1fr 1fr;gap:4px}
-.tp-row button{display:flex;align-items:center;gap:8px;text-align:left;background:none;border:1px solid transparent;border-radius:8px;padding:6px 8px;font:inherit;color:var(--tc-16211c);cursor:pointer}
-.tp-row button:hover{background:var(--tc-eef0ec)}
-.tp-row button[aria-checked="true"]{border-color:var(--tc-1f6b4b);background:var(--tc-e3efe8);font-weight:600}
-.tp-sw{flex:none;width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
-#tp-btn:focus-visible,.tp-row button:focus-visible{outline:2px solid var(--tc-1f6b4b);outline-offset:2px}
-@media print{#tp{display:none}}
 body{margin:0}
 html{scroll-behavior:smooth}
 a{color:var(--tc-1f6b4b)}a:hover{color:var(--tc-16211c)}
@@ -43,6 +22,8 @@ summary{cursor:pointer}
 .spin-rev{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite reverse}
 .spin-fast{transform-box:fill-box;transform-origin:center;animation:spin 22s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.stage.go{cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.stage.go:hover,.stage.go:focus-visible{border-color:var(--tc-1f6b4b);box-shadow:0 0 0 3px rgba(29,94,104,.18);outline:none}
 .stage{position:relative;height:250px;border-radius:14px;overflow:hidden;background:#FFFFFF;border:1px solid var(--tc-d9ded8)}
 .box{position:absolute;left:50%;top:50%;width:380px;height:220px;margin:-110px 0 0 -190px}
 @media (max-width:420px){.box{transform:scale(.82)}}
@@ -115,7 +96,6 @@ summary{cursor:pointer}
 @keyframes a8ok{0%,46%{opacity:0;transform:translateY(8px)}52%,92%{opacity:1;transform:none}98%,100%{opacity:0}}
 @media (prefers-reduced-motion: reduce){.stage *, svg g{animation:none !important}}
 </style>
-<script>try{var t=(location.search.match(/[?&]theme=([a-z]+)/)||[])[1]||localStorage.getItem('tc-theme');if(t&&t!=='vert')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: var(--tc-16211c); background: var(--tc-f6f7f4); font-size: 17px; line-height: 1.55; overflow-x: hidden">
@@ -129,7 +109,7 @@ summary{cursor:pointer}
 <nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px">
 <a href="#exemples" style="color: var(--tc-16211c); text-decoration: none; padding: 12px 0">Exemples</a>
 <a href="#prix" style="color: var(--tc-16211c); text-decoration: none; padding: 12px 0">Prix</a>
-<a href="#qui" style="color: var(--tc-16211c); text-decoration: none; padding: 12px 0">Qui je suis</a>
+<a href="#qui" style="color: var(--tc-16211c); text-decoration: none; padding: 12px 0">Qui suis-je ?</a>
 <a href="#contact" style="background: var(--tc-1f6b4b); color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: 600">Décrire ma tâche</a>
 </nav>
 </div>
@@ -140,7 +120,7 @@ summary{cursor:pointer}
 <section style="position: relative; max-width: 1120px; margin: 0 auto; padding: 64px 24px 56px; display: flex; flex-wrap: wrap; gap: 44px; align-items: center">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; align-self: flex-start; font-size: 14px; font-weight: 700; color: var(--tc-16211c); background: #F2C14E; padding: 6px 14px; border-radius: 999px">Moins de clics, plus de temps pour votre métier</p>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.01em">Les tâches répétitives de votre travail,<br>un petit outil peut les faire à votre place.</h1>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.01em">Vos tâches répétitives,<br>un petit outil peut les faire à votre place.</h1>
 <p style="margin: 0; font-size: 19px; color: var(--tc-3e4b44); max-width: 560px">TacTic Solutions conçoit des outils sur mesure pour les indépendants et les petites entreprises : un bouton de plus dans votre navigateur ou dans Excel, qui fait en quelques secondes ce que vous faites à la main au quotidien.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
 <a href="#contact" style="background: var(--tc-1f6b4b); color: #FFFFFF; text-decoration: none; padding: 16px 26px; border-radius: 8px; font-weight: 600; font-size: 18px">Décrire ma tâche en deux minutes</a>
@@ -197,33 +177,34 @@ summary{cursor:pointer}
 </div>
 </section>
 
-<section style="background: var(--tc-16211c); color: var(--tc-f6f7f4)">
+<section style="background: var(--tc-deep); color: var(--tc-f6f7f4)">
 <div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 44px">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 30px; line-height: 1.15">Votre tâche peut-elle être confiée à un outil ?</h2>
-<p style="margin: 0; font-size: 18px">Si elle est longue ou répétitive, et qu'une personne très patiente, sans qualification particulière, pourrait la faire parce que les consignes ne changent jamais : oui.</p>
-<p style="margin: 0; color: #F2C14E; font-weight: 600">L'objectif : vous débarrasser de la tâche dont vous avez assez, même si elle ne prend que cinq minutes par jour.</p>
+<ul style="margin: 0; padding-left: 1.2em; font-size: 20px; display: flex; flex-direction: column; gap: 6px"><li>Si elle est longue ou répétitive ;</li><li>si une personne très patiente, sans qualification particulière, pourrait la faire ;</li><li>si les consignes ne changent jamais.</li></ul>
+<p style="margin: 0; font-size: 22px; font-weight: 700">Oui.</p>
+<p style="margin: 0; color: #F2C14E; font-weight: 600">L'objectif : vous débarrasser de la tâche que vous en avez assez de répéter, même si elle ne prend que cinq minutes par jour.</p>
 </div>
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-weight: 600; color: #F2C14E">Vous vous reconnaissez peut-être ici</p>
+<p style="margin: 0; font-weight: 600; color: #F2C14E">Vous vous reconnaissez ici ? Quelques exemples :</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-bouton" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Compenser un logiciel auquel il manque une fonction</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-page" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Aller voir plusieurs fois par jour si une page a changé</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-excel" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Reporter des données d'un fichier à un autre</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-factures" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Recopier, renommer, classer des fichiers à la main</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-mail" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Copier-coller à la chaîne d'un logiciel à un autre</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-formulaire" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Remplir les mêmes formulaires, fournisseur après fournisseur</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-tarif" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Reporter à la main les prix d'un tarif fournisseur</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li style="border-bottom: 1px solid var(--tc-36453d); "><a href="#ex-documents" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Fabriquer les mêmes documents, un par personne</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
-<li><a href="#ex-boutique" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Recopier les fiches produits d'un fournisseur dans votre boutique</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-bouton" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Compenser un logiciel auquel il manque une fonction</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-page" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Aller voir régulièrement si une page web a changé</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-excel" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Reporter les lignes d'un fichier dans votre tableau, une à une</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-factures" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Recopier, renommer, classer des fichiers à la main</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-mail" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Copier-coller à la chaîne depuis vos mails ou un logiciel</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-formulaire" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Remplir les mêmes formulaires, fournisseur après fournisseur, client après client</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-tarif" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Mettre à jour vos prix à chaque nouveau tarif fournisseur</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li style="border-bottom: 1px solid rgba(255,255,255,.18); "><a href="#ex-documents" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Produire un courrier ou une attestation par personne</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
+<li><a href="#ex-boutique" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; color: var(--tc-f6f7f4); text-decoration: none"><span>Recopier dans votre boutique les fiches produits d'un fournisseur</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tc-c9d3cc); flex: none"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a></li>
 </ul>
 </div>
 </div>
 </section>
 
 <section id="exemples" style="max-width: 1120px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 18px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Neuf tâches qu'un outil peut faire à votre place</h2>
-<p style="margin: 0; color: var(--tc-3e4b44)">Neuf tâches répétitives que l'on retrouve chez les indépendants et dans les petites entreprises.</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Neuf exemples de tâches qu'un outil peut faire à votre place</h2>
+<p style="margin: 0; color: var(--tc-3e4b44)">Des tâches répétitives que l'on retrouve chez les indépendants et dans les petites entreprises.</p>
 <p style="margin: 8px 0 0; background: #F2C14E; color: var(--tc-16211c); border-radius: 12px; padding: 16px 20px; font-size: 18px; font-weight: 600">La vôtre ne ressemble à aucun de ces exemples ?<br>C'est le cas le plus fréquent : chaque outil est conçu sur mesure.</p>
 
 <article id="ex-bouton" style="display: flex; flex-wrap: wrap; flex-direction: row; gap: 36px; align-items: center; padding: 30px 0; border-top: 1px solid var(--tc-d9ded8)">
@@ -260,7 +241,7 @@ summary{cursor:pointer}
 <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: var(--tc-1f6b4b)">Exemple 2</p>
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 26px; line-height: 1.2">Prévenu quand une page change</h3>
 <p style="margin: 0; color: var(--tc-3e4b44)"><strong style="color: #8A5A3B">Avant :</strong> vous retournez voir les mêmes pages plusieurs fois par jour ou par semaine : la fiche d'une entreprise cliente, un site d'annonces, un portail d'appels d'offres. La plupart du temps, rien n'a bougé.</p>
-<p style="margin: 0"><strong style="color: var(--tc-1f6b4b)">Avec l'outil :</strong> l'outil vérifie à votre place. Dès qu'un changement apparaît, vous recevez une alerte sur votre téléphone, avec ce qui a changé.</p>
+<p style="margin: 0"><strong style="color: var(--tc-1f6b4b)">Avec l'outil :</strong> la vérification se fait automatiquement. Dès qu'un changement apparaît, vous recevez une alerte sur votre téléphone ou par mail, avec ce qui a changé.</p>
 </div>
 <div style="flex: 1 1 400px; min-width: 0"><div class="stage" role="img" aria-label="Animation : l'outil vérifie une fiche d'entreprise, repère un changement et affiche une alerte.">
 <div class="box">
@@ -365,7 +346,7 @@ summary{cursor:pointer}
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: var(--tc-1f6b4b)">Exemple 6</p>
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 26px; line-height: 1.2">Le formulaire qui se remplit en un clic</h3>
-<p style="margin: 0; color: var(--tc-3e4b44)"><strong style="color: #8A5A3B">Avant :</strong> chaque plateforme, chaque fournisseur ou chaque démarche vous redemande les mêmes informations (raison sociale, SIRET, adresse, téléphone), les vôtres ou celles d'un client. Vous les retapez champ par champ, ou vous les recopiez depuis une fiche.</p>
+<p style="margin: 0; color: var(--tc-3e4b44)"><strong style="color: #8A5A3B">Avant :</strong> chaque plateforme, chaque fournisseur ou chaque démarche vous redemande le même type d'informations (raison sociale, SIRET, adresse, téléphone), les vôtres ou celles d'un client. Vous les retapez champ par champ, ou vous les recopiez depuis une fiche.</p>
 <p style="margin: 0"><strong style="color: var(--tc-1f6b4b)">Avec l'outil :</strong> un bouton « Remplir » apparaît sur le formulaire. Il va chercher les informations là où elles se trouvent : votre fiche entreprise, la ligne du bon client dans votre fichier, un tableau Excel. Il ne reste qu'à relire, puis à envoyer.</p>
 </div>
 <div style="flex: 1 1 400px; min-width: 0"><div class="stage" role="img" aria-label="Animation : un bouton Remplir apparaît sur un formulaire en ligne, un clic sélectionne le bon client dans un fichier clients et remplit les champs avec ses informations.">
@@ -470,9 +451,9 @@ summary{cursor:pointer}
 </article>
 
 
-<div style="background: var(--tc-16211c); color: var(--tc-f6f7f4); border-radius: 14px; padding: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; margin-top: 12px">
-<div style="flex: 1 1 420px; min-width: 0"><h3 style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Et chez vous ?</h3><p style="margin: 0; color: var(--tc-c9d3cc)">Décrivez la tâche qui vous agace, avec vos mots. Savoir si elle s'automatise, c'est justement l'objet du premier échange.</p></div>
-<a href="#contact" style="background: #F2C14E; color: var(--tc-16211c); text-decoration: none; padding: 14px 20px; border-radius: 8px; font-weight: 600">Décrire ma tâche</a>
+<div style="background: var(--tc-deep); color: var(--tc-f6f7f4); border-radius: 14px; padding: 28px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; margin-top: 12px">
+<div style="flex: 1 1 420px; min-width: 0"><h3 style="margin: 0 0 6px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Et chez vous ?</h3><p style="margin: 0; color: var(--tc-c9d3cc)">Décrivez la tâche qui vous agace, avec vos mots.<br>Savoir si elle s'automatise, c'est justement l'objet du premier échange.</p></div>
+<a href="#contact" style="background: #F2C14E; color: var(--tc-16211c); text-decoration: none; padding: 14px 20px; border-radius: 8px; font-weight: 600">Décrivez-moi votre tâche</a>
 </div>
 </section>
 
@@ -488,8 +469,8 @@ summary{cursor:pointer}
 <ol style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px">
 <li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><div><p style="margin: 0; font-weight: 600">Vous m'expliquez ce qui vous fait perdre du temps ou qui vous pèse</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Même sans savoir ce qui peut être automatisé.</p></div></li>
 <li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><div><p style="margin: 0; font-weight: 600">Nous convenons d'un entretien téléphonique</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Gratuit, pour voir ensemble ce qui peut être fait.</p></div></li>
-<li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><div><p style="margin: 0; font-weight: 600">Vous recevez une proposition écrite</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Avec le prix fixe et la date.</p></div></li>
-<li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><div><p style="margin: 0; font-weight: 600">L'outil est testé avec vous</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Sur vos cas réels.</p></div></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><div><p style="margin: 0; font-weight: 600">Vous recevez une proposition écrite</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Avec le prix fixe.</p></div></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><div><p style="margin: 0; font-weight: 600">L'outil est testé avec vous</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Sur vos cas réels, dans votre environnement de travail.</p></div></li>
 <li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--tc-1f6b4b); color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: flex; align-items: center; justify-content: center">5</span><div><p style="margin: 0; font-weight: 600">Vous payez s'il fait ce qui était prévu</p><p style="margin: 2px 0 0; font-size: 15px; color: var(--tc-3e4b44)">Sinon, vous ne devez rien.</p></div></li>
 </ol>
 </div>
@@ -499,7 +480,7 @@ summary{cursor:pointer}
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Un outil qui vous appartient</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 18px">
 <div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid var(--tc-d9ded8); border-radius: 14px; padding: 20px"><p style="margin: 0 0 6px; font-weight: 600">En local</p><p style="margin: 0; font-size: 16px; color: var(--tc-3e4b44)">Vos informations ne passent par aucun service tiers.</p></div>
-<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid var(--tc-d9ded8); border-radius: 14px; padding: 20px"><p style="margin: 0 0 6px; font-weight: 600">Des règles fixes</p><p style="margin: 0; font-size: 16px; color: var(--tc-3e4b44)">Il fait la même chose à chaque fois, sans surprise.</p></div>
+<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid var(--tc-d9ded8); border-radius: 14px; padding: 20px"><p style="margin: 0 0 6px; font-weight: 600">Des règles fixes</p><p style="margin: 0; font-size: 16px; color: var(--tc-3e4b44)">Il fait la même chose à chaque fois, sans mauvaise surprise.</p></div>
 <div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid var(--tc-d9ded8); border-radius: 14px; padding: 20px"><p style="margin: 0 0 6px; font-weight: 600">Payé une fois</p><p style="margin: 0; font-size: 16px; color: var(--tc-3e4b44)">Sans abonnement, il est à vous et le reste.</p></div>
 <div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid var(--tc-d9ded8); border-radius: 14px; padding: 20px"><p style="margin: 0 0 6px; font-weight: 600">Vos données, votre choix</p><p style="margin: 0; font-size: 16px; color: var(--tc-3e4b44)">Pendant la conception : accès direct, quelques échantillons ou échantillons anonymisés.</p></div>
 </div>
@@ -509,33 +490,32 @@ summary{cursor:pointer}
 <div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
 <img src="benoit-verdier.jpg" alt="Benoît Verdier, fondateur de TacTic Solutions, à son bureau" width="300" height="402" onerror="this.outerHTML='<div style=&quot;flex:0 1 300px;min-width:0;aspect-ratio:720/964;width:300px;max-width:100%;border-radius:16px;background:var(--tc-c7d6cd);display:flex;align-items:center;justify-content:center;color:var(--tc-2c3a33);font-size:15px&quot;>Photo à venir</div>'" style="flex: 0 1 300px; min-width: 0; max-width: 100%; height: auto; aspect-ratio: 720 / 964; object-fit: cover; border-radius: 16px; box-shadow: 0 12px 30px rgba(var(--tc-ink-rgb),.12)">
 <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Qui je suis</h2>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Qui suis-je ?</h2>
 <p style="margin: 0; font-size: 18px">Je m'appelle Benoît Verdier, je vis à Nantes. Ingénieur de formation, j'aborde chaque problème avec méthode : comprendre comment le travail se fait vraiment, étape par étape, avant de chercher ce qui peut être automatisé.</p>
 <p style="margin: 0; color: var(--tc-2c3a33)">Depuis des années, je suis aussi traducteur indépendant. Mon métier consiste à saisir une idée exprimée dans une langue et à la restituer fidèlement dans une autre. Il m'a appris à entrer très vite dans des outils métiers et des façons de travailler propres à chacun de mes clients.</p>
 <p style="margin: 0; color: var(--tc-2c3a33)">J'ai d'abord conçu ces outils et ces automatisations pour moi. Je connais la frustration de perdre du temps sur des tâches ennuyeuses, ou de travailler avec un logiciel auquel il manque toujours la petite fonction qui simplifierait tout. Régler ces problèmes par de petits ajouts me procure une vraie satisfaction, et j'ai envie de la faire découvrir à d'autres professionnels.</p>
-<p style="margin: 0; font-weight: 600">Par mail, par téléphone, en visio, ou sur place si nécessaire · 06 00 00 00 00 · contact@tacticsolutions.fr <span style="font-weight: 400; font-size: 14px; color: var(--tc-4d5a53)">(fictifs)</span></p>
-<a href="#contact" style="align-self: flex-start; background: var(--tc-1f6b4b); color: #FFFFFF; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600">Décrire ma tâche</a>
+<p style="margin: 0; font-weight: 600">Par mail, par téléphone, en visio, ou sur place si nécessaire · contact@tacticsolutions.fr</p>
+<a href="#contact" style="align-self: flex-start; background: var(--tc-1f6b4b); color: #FFFFFF; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600">Prendre contact</a>
 </div>
 </div>
 </section>
 
 <section id="questions" style="max-width: 800px; margin: 0 auto; padding: 64px 24px 24px; display: flex; flex-direction: column; gap: 6px">
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15; margin-bottom: 12px">Questions fréquentes</h2>
-<details open style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Concrètement, qu'est-ce que je reçois ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Un petit programme installé sur votre ordinateur, qui fait la tâche à votre place. Le plus souvent, il prend la forme d'un bouton ajouté dans votre navigateur internet (Chrome, Edge, Firefox…) : on parle alors d'« extension ». Il peut aussi s'agir d'un bouton dans votre fichier Excel. Vous cliquez, la tâche se fait. L'installation est comprise.</p></details>
+<details open style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Concrètement, qu'est-ce que je reçois ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Un petit programme installé sur mon ordinateur, qui fait la tâche à ma place. Le plus souvent, il prend la forme d'un bouton ajouté dans mon navigateur internet (Chrome, Edge, Firefox…) : on parle alors d'« extension ». Il peut aussi s'agir d'un bouton dans mon fichier Excel. Je clique, la tâche se fait. L'installation est comprise.</p></details>
 <details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Combien ça coûte ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">À partir de 150 €. La plupart des outils coûtent entre 200 et 600 €. Le prix est fixé avant de commencer, et réglé à la livraison. Vous payez s'il fait ce qui était prévu. Sinon, vous ne devez rien.</p></details>
-<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Et si ma tâche demande une intelligence artificielle ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Certaines tâches en ont besoin, par exemple comprendre un message rédigé librement. Si c'est le cas de la vôtre, vous en serez informé avant de commencer.</p></details>
-<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Mes informations partent-elles quelque part ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Non. L'outil fonctionne en local, sur votre ordinateur, sans passer par un service tiers.</p></details>
-<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Je ne saurais pas expliquer ce dont j'ai besoin.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Aucun vocabulaire technique n'est nécessaire : décrivez simplement ce que vous faites et ce qui vous agace. Pendant l'entretien téléphonique, quelques questions simples suffisent à cerner votre besoin, avec un partage d'écran si c'est plus parlant.</p></details>
-<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Mon logiciel fait déjà tout.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">C'est souvent vrai. La question porte sur ce que vous faites à la main autour : recopier, vérifier, remettre en forme, importer des données.</p></details>
-<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Je ne suis pas à l'aise avec l'informatique.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Aucun souci : vous n'avez rien à apprendre ni à régler. L'outil est livré installé et prêt à servir. Un clic sur le bouton, et la tâche est faite.</p></details>
-<details style="padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">J'ai besoin d'une assistance sur place.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Si nécessaire, je me déplace dans l'agglomération nantaise.</p></details>
+<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Et si ma tâche demande une intelligence artificielle ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Certaines tâches en ont besoin, par exemple comprendre un message rédigé librement. Si c'est le cas de la mienne, j'en suis informé avant de commencer.</p></details>
+<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Mes informations partent-elles quelque part ?</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Non. L'outil fonctionne en local, sur mon ordinateur, sans passer par un service tiers.</p></details>
+<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Je ne saurais pas expliquer ce dont j'ai besoin.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Aucun vocabulaire technique n'est nécessaire : il me suffit de décrire ce que je fais et ce qui m'agace. Pendant l'entretien téléphonique, quelques questions simples suffisent à cerner mon besoin, avec un partage d'écran si c'est plus parlant.</p></details>
+<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Mon logiciel fait déjà tout.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">C'est souvent vrai. La question porte sur ce que je fais à la main ou de manière répétitive, autour : recopier, vérifier, remettre en forme, importer des données.</p></details>
+<details style="border-bottom: 1px solid var(--tc-d9ded8); padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">Je ne suis pas à l'aise avec l'informatique.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Aucun souci : je n'ai rien à apprendre ni à paramétrer. L'outil est livré installé et prêt à servir. Un clic sur le bouton, et la tâche est faite.</p></details>
+<details style="padding: 12px 0"><summary style="font-weight: 600; font-size: 18px; padding: 6px 0">J'ai besoin d'une assistance sur place.</summary><p style="margin: 10px 0 0; color: var(--tc-3e4b44)">Si nécessaire, et à ma demande, un déplacement sur place est possible dans l'agglomération nantaise.</p></details>
 </section>
 
 <section id="contact" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 72px; display: flex; flex-wrap: wrap; gap: 44px">
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Qu'est-ce qui vous prend du temps ?</h2>
 <p style="margin: 0; color: var(--tc-3e4b44)">Quelques mots suffisent, sans vocabulaire technique. Réponse personnelle sous 72 heures.</p>
-<p style="margin: 0; color: var(--tc-3e4b44)">Vous préférez en discuter directement ? <strong style="color: var(--tc-16211c)">06 00 00 00 00</strong></p>
 </div>
 <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border: 1px solid var(--tc-d9ded8); border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-direction: column; gap: 6px"><label for="l-tache" style="font-weight: 600; font-size: 16px">Ce qui vous fait perdre du temps ou qui vous pèse</label><textarea id="l-tache" name="Demande du visiteur" rows="4" required placeholder="Chaque lundi, je recopie les commandes de la semaine dans mon tableau…&#10;Plusieurs fois par jour, je vais voir si une annonce a été publiée…&#10;À chaque devis, je renomme le PDF et je le range dans le bon dossier…" style="font: inherit; padding: 14px; border: 1px solid var(--tc-8a968f); border-radius: 8px; background: #FFFFFF; color: var(--tc-16211c); resize: vertical"></textarea></div>
@@ -570,38 +550,26 @@ summary{cursor:pointer}
 </script>
 </section>
 
-<footer style="background: var(--tc-16211c); color: var(--tc-c9d3cc); font-size: 15px">
+<footer style="background: var(--tc-deep); color: var(--tc-c9d3cc); font-size: 15px">
 <div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
-<div style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block"><circle cx="28" cy="28" r="23" stroke-width="4" style="stroke: var(--tc-f6f7f4)"></circle><path d="M28 8v3.5M48 28h-3.5M28 48v-3.5M8 28h3.5" stroke-width="3" style="stroke: var(--tc-f6f7f4)"></path><path d="M20 23.5L28 29L37 13" stroke="#F2C14E" stroke-width="5"></path><circle cx="28" cy="29" r="2.4" style="fill: var(--tc-f6f7f4)"></circle><path d="M49.0 37.0L51.3 37.2L52.3 41.1L53.7 41.9L57.5 40.5L59.0 42.3L56.9 45.7L57.3 47.3L61.0 49.0L60.8 51.3L56.9 52.3L56.1 53.7L57.5 57.5L55.7 59.0L52.3 56.9L50.7 57.3L49.0 61.0L46.7 60.8L45.7 56.9L44.3 56.1L40.5 57.5L39.0 55.7L41.1 52.3L40.7 50.7L37.0 49.0L37.2 46.7L41.1 45.7L41.9 44.3L40.5 40.5L42.3 39.0L45.7 41.1L47.3 40.7Z" stroke-width="3" style="fill: var(--tc-16211c); stroke: var(--tc-f6f7f4)"></path><circle cx="49" cy="49" r="3.6" fill="#F2C14E"></circle></svg><p style="margin: 0">TacTic Solutions — Benoît Verdier, Nantes · SIREN 000 000 000</p></div>
-<p style="margin: 0"><a href="#contact" style="color: var(--tc-f6f7f4)">Contact</a> · [MENTIONS LÉGALES] · [CONFIDENTIALITÉ]</p>
+<div style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block"><circle cx="28" cy="28" r="23" stroke-width="4" style="stroke: var(--tc-f6f7f4)"></circle><path d="M28 8v3.5M48 28h-3.5M28 48v-3.5M8 28h3.5" stroke-width="3" style="stroke: var(--tc-f6f7f4)"></path><path d="M20 23.5L28 29L37 13" stroke="#F2C14E" stroke-width="5"></path><circle cx="28" cy="29" r="2.4" style="fill: var(--tc-f6f7f4)"></circle><path d="M49.0 37.0L51.3 37.2L52.3 41.1L53.7 41.9L57.5 40.5L59.0 42.3L56.9 45.7L57.3 47.3L61.0 49.0L60.8 51.3L56.9 52.3L56.1 53.7L57.5 57.5L55.7 59.0L52.3 56.9L50.7 57.3L49.0 61.0L46.7 60.8L45.7 56.9L44.3 56.1L40.5 57.5L39.0 55.7L41.1 52.3L40.7 50.7L37.0 49.0L37.2 46.7L41.1 45.7L41.9 44.3L40.5 40.5L42.3 39.0L45.7 41.1L47.3 40.7Z" stroke-width="3" style="fill: var(--tc-16211c); stroke: var(--tc-f6f7f4)"></path><circle cx="49" cy="49" r="3.6" fill="#F2C14E"></circle></svg><p style="margin: 0">TacTic Solutions — BENOIT VERDIER SASU, Nantes · SIREN 947 928 123</p></div>
+<p style="margin: 0"><a href="#contact" style="color: var(--tc-f6f7f4)">Contact</a> · <a href="mentions-legales.html" style="color: var(--tc-f6f7f4)">Mentions légales</a> · <a href="confidentialite.html" style="color: var(--tc-f6f7f4)">Confidentialité</a></p>
 </div>
 </footer>
 
 </div>
 
-<!-- Sélecteur de couleur du thème (provisoire) -->
-<div id="tp">
-<div id="tp-menu" role="radiogroup" aria-label="Couleur du site" hidden><p class="tp-g">Verts</p><div class="tp-row"><button type="button" role="radio" aria-checked="false" data-t="vert" title="Vert forêt (actuel)"><span class="tp-sw" style="background:#1F6B4B"></span>Vert forêt (actuel)</button><button type="button" role="radio" aria-checked="false" data-t="sauge" title="Vert sauge"><span class="tp-sw" style="background:#4A6E52"></span>Vert sauge</button><button type="button" role="radio" aria-checked="false" data-t="olive" title="Vert olive"><span class="tp-sw" style="background:#56662A"></span>Vert olive</button><button type="button" role="radio" aria-checked="false" data-t="sapin" title="Vert sapin"><span class="tp-sw" style="background:#1F4F40"></span>Vert sapin</button></div><p class="tp-g">Terres</p><div class="tp-row"><button type="button" role="radio" aria-checked="false" data-t="terracotta" title="Terracotta"><span class="tp-sw" style="background:#B5543A"></span>Terracotta</button><button type="button" role="radio" aria-checked="false" data-t="brique" title="Brique"><span class="tp-sw" style="background:#9A3B2B"></span>Brique</button><button type="button" role="radio" aria-checked="false" data-t="rouille" title="Rouille"><span class="tp-sw" style="background:#9C5228"></span>Rouille</button><button type="button" role="radio" aria-checked="false" data-t="ocre" title="Ocre"><span class="tp-sw" style="background:#8C6418"></span>Ocre</button><button type="button" role="radio" aria-checked="false" data-t="noisette" title="Brun noisette"><span class="tp-sw" style="background:#7A5235"></span>Brun noisette</button></div><p class="tp-g">Bleus</p><div class="tp-row"><button type="button" role="radio" aria-checked="false" data-t="petrole" title="Bleu pétrole"><span class="tp-sw" style="background:#1D5E68"></span>Bleu pétrole</button><button type="button" role="radio" aria-checked="false" data-t="ardoise" title="Bleu ardoise"><span class="tp-sw" style="background:#3F5A73"></span>Bleu ardoise</button><button type="button" role="radio" aria-checked="false" data-t="marine" title="Bleu marine"><span class="tp-sw" style="background:#2A4A75"></span>Bleu marine</button></div></div>
-<button id="tp-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="tp-menu"><span class="tp-sw" style="background:var(--tc-1f6b4b)"></span>Couleurs</button>
-</div>
 <script>
 (function(){
-  var root=document.documentElement, btn=document.getElementById('tp-btn'), menu=document.getElementById('tp-menu');
-  var items=menu.querySelectorAll('[data-t]');
-  function apply(t){
-    if(!menu.querySelector('[data-t="'+t+'"]')) t='vert';
-    if(t==='vert') root.removeAttribute('data-theme'); else root.setAttribute('data-theme',t);
-    items.forEach(function(b){b.setAttribute('aria-checked', b.getAttribute('data-t')===t?'true':'false');});
-    try{localStorage.setItem('tc-theme',t);}catch(e){}
-  }
-  var q=(location.search.match(/[?&]theme=([a-z]+)/)||[])[1], saved=null;
-  try{saved=localStorage.getItem('tc-theme');}catch(e){}
-  apply(q||saved||'vert');
-  function toggle(open){menu.hidden=!open; btn.setAttribute('aria-expanded',open?'true':'false');}
-  btn.addEventListener('click',function(e){e.stopPropagation();toggle(menu.hidden);});
-  items.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-t'));});});
-  document.addEventListener('click',function(e){if(!document.getElementById('tp').contains(e.target)) toggle(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){toggle(false);btn.focus();}});
+  var ta=document.getElementById('l-tache');
+  function go(){var c=document.getElementById('contact');if(c)c.scrollIntoView({behavior:'smooth'});if(ta)setTimeout(function(){try{ta.focus({preventScroll:true});}catch(e){}},500);}
+  document.querySelectorAll('.stage').forEach(function(st){
+    st.classList.add('go');st.setAttribute('tabindex','0');st.setAttribute('role','link');
+    st.setAttribute('aria-label',(st.getAttribute('aria-label')||'Exemple')+' Cliquez pour me décrire une tâche de ce type.');
+    st.title='Cette tâche vous parle ? Décrivez-moi la vôtre';
+    st.addEventListener('click',go);
+    st.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+  });
 })();
 </script>
 </body>
